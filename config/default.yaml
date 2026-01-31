@@ -1,0 +1,12 @@
+# Default experiment configuration for stego_lab
+seed: 2026
+alpha_list: [0.05, 0.10, 0.20, 0.30, 0.40]
+repeat: 5
+methods: [lsbr, lsbm, lsbm_revisited, emd]
+shuffle_positions: true
+data_dir: data/processed_images
+extensions: [".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"]
+output_dir: output
+results_long: results_long.csv
+results_agg: results_agg.csv
+config_snapshot: config_snapshot.yaml
